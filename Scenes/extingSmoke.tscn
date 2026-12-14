@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://boyec6l8tssto"]
+
+[node name="ExtingSmoke" type="CPUParticles2D" unique_id=1406766289]
+amount = 200
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 10.0
+direction = Vector2(-100, 0)
+spread = 30.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 50.0
+initial_velocity_max = 150.0
+scale_amount_min = 5.0
+scale_amount_max = 5.0
