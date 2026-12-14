@@ -1,9 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://dhig803qhp6ct"]
-
-[ext_resource type="Texture2D" uid="uid://u0n2gm5hg5jh" path="res://Materials/Wall/concrete_wall_009_diff_1k.jpg" id="1_lcv6a"]
-
-[resource]
-albedo_texture = ExtResource("1_lcv6a")
-normal_enabled = true
-uv1_scale = Vector3(0.5, 0.5, 0.5)
-uv1_triplanar = true
